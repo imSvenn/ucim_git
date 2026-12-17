@@ -1,0 +1,1 @@
+ovo je lokalno spremljena datoteka koja ce nadamo se otici i na github
